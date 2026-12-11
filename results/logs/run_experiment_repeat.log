@@ -1,0 +1,21 @@
+partitions: {'train': {'n': 13161, 'n_vulnerable': 387, 'positive_rate': 0.0294}, 'valA': {'n': 2565, 'n_vulnerable': 65, 'positive_rate': 0.0253}, 'valB': {'n': 2566, 'n_vulnerable': 65, 'positive_rate': 0.0253}, 'test': {'n': 4576, 'n_vulnerable': 119, 'positive_rate': 0.026}}
+  rf: fit 6.6 s
+  svm: fit 25.4 s
+  mlp: fit 7.3 s
+  nn: fit 2.5 s
+latency ms/1000 rows: {'rf': 45.59, 'svm': 2511.72, 'mlp': 8.76, 'nn': 7.9}
+val-A macro F1: {'clean': {'rf': 0.6171, 'svm': 0.5959, 'mlp': 0.552, 'nn': 0.5806}, 'missing:low': {'rf': 0.6142, 'svm': 0.6059, 'mlp': 0.5483, 'nn': 0.5788}, 'missing:mid': {'rf': 0.6115, 'svm': 0.5862, 'mlp': 0.5518, 'nn': 0.5852}, 'missing:high': {'rf': 0.6265, 'svm': 0.6064, 'mlp': 0.5371, 'nn': 0.5753}, 'noise:low': {'rf': 0.6234, 'svm': 0.5705, 'mlp': 0.5427, 'nn': 0.5695}, 'noise:mid': {'rf': 0.5923, 'svm': 0.5427, 'mlp': 0.5202, 'nn': 0.5783}, 'noise:high': {'rf': 0.514, 'svm': 0.5553, 'mlp': 0.5414, 'nn': 0.5531}}
+band edges: {'missing': [0.025, 0.075, 0.15], 'noise': [0.37516, 1.16959, 2.36782]}
+weights: (0.6, 0.2, 0.2) val-B objective: 0.5585
+selection map: {'clean': 'rf', 'missing:low': 'rf', 'missing:mid': 'rf', 'missing:high': 'rf', 'noise:low': 'rf', 'noise:mid': 'nn', 'noise:high': 'nn'}
+static model: rf
+test clean: static 0.573 | nn 0.5515 | adaptive 0.573
+test missing_5: static 0.577 | nn 0.5577 | adaptive 0.5787
+test missing_10: static 0.5752 | nn 0.5669 | adaptive 0.5725
+test missing_20: static 0.5622 | nn 0.5607 | adaptive 0.5722
+test noise_5: static 0.5148 | nn 0.5508 | adaptive 0.5756
+test noise_10: static 0.4934 | nn 0.5505 | adaptive 0.5523
+test noise_20: static 0.4934 | nn 0.537 | adaptive 0.5545
+replay missing: 2 adaptation events; degraded phase macro F1 static 0.5507 adaptive 0.5537
+replay noise: 2 adaptation events; degraded phase macro F1 static 0.4929 adaptive 0.579
+done in 246.4 s -> /home/bakytzhan/MoOD/ENDTERM MoOD/results/repeat/metrics.json

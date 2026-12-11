@@ -1,0 +1,48 @@
+{
+  "code_hash_overlap": {
+    "train-valA": 0,
+    "train-valB": 0,
+    "train-test": 0,
+    "valA-valB": 0,
+    "valA-test": 0,
+    "valB-test": 0
+  },
+  "feature_row_overlap": {
+    "train-valA": 0,
+    "train-valB": 0,
+    "train-test": 0,
+    "valA-valB": 13,
+    "valA-test": 1,
+    "valB-test": 0
+  },
+  "duplicate_code_within_train": 0,
+  "train_rows_removed_identical_embedding_to_val_or_test": 51,
+  "duplicate_feature_rows_within_train_kept": 82,
+  "note": "identical embeddings come from functions longer than 512 tokens that share their first 512 tokens (often a vulnerable/fixed P1/P2 pair); the feature_row_overlap counts are measured AFTER the train-only removal",
+  "nan_in_clean_features": 0,
+  "n_features": 768,
+  "target_leakage": "features are only CodeBERT embeddings of the code text; label, CWE, commit and part columns are never used as predictors",
+  "partitions": {
+    "train": {
+      "n": 13161,
+      "n_vulnerable": 387,
+      "positive_rate": 0.0294
+    },
+    "valA": {
+      "n": 2565,
+      "n_vulnerable": 65,
+      "positive_rate": 0.0253
+    },
+    "valB": {
+      "n": 2566,
+      "n_vulnerable": 65,
+      "positive_rate": 0.0253
+    },
+    "test": {
+      "n": 4576,
+      "n_vulnerable": 119,
+      "positive_rate": 0.026
+    }
+  },
+  "max_abs_feature_label_corr_train": 0.1748
+}

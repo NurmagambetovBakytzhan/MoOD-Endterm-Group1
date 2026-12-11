@@ -1,0 +1,16 @@
+{
+  "dataset": {
+    "name": "X1 with P3 (java_k_1_strict_2023_06_30)",
+    "url": "https://github.com/rmusab/vul-llm-finetune/tree/main/Datasets/with_p3",
+    "version": "commit 862ed17 (2025-04-02), archive dated 2023-06-30",
+    "licence": "No licence file in repository; academic use only",
+    "archive_sha256": "76e1bc8dd360d122b8939569bf57919df4f388d37d3f1762b0088732ba919e58"
+  },
+  "features": "frozen microsoft/codebert-base, mean of last hidden layer, max 512 tokens (midterm src/train_frozen_mlp.py)",
+  "feature_files_sha256": {
+    "train": "fba207d3810567e3f0e9bb0815d67aaf0caad8f84538afb089dccba45d513779",
+    "val": "9a76297192a5eff59ebd26cecd78889aa8755e8ab98576bc5f84c2003a02c5fd",
+    "test": "27a0236ce9ab26e803616ca1c5c4e53066244ed05ff467b54fab154924dc1e94"
+  },
+  "meta_sha256": "3fed2cbd0f7cdb5816315696b18b598b971253eda75003553ab9a47918de2d50"
+}

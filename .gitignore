@@ -1,0 +1,8 @@
+# large / regenerable inputs (see README "Reproduce")
+data/*.npy
+models/
+results/smoke/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+~$*

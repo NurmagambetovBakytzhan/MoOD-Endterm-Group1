@@ -1,0 +1,316 @@
+{
+  "weights": {
+    "a": 0.6,
+    "b": 0.2,
+    "c": 0.2
+  },
+  "edges": {
+    "missing": [
+      0.025,
+      0.075,
+      0.15
+    ],
+    "noise": [
+      0.37516,
+      1.16959,
+      2.36782
+    ]
+  },
+  "adapt_threshold": true,
+  "table": {
+    "clean": {
+      "rf": {
+        "f1": 0.6171,
+        "threshold": 0.167875,
+        "threshold_clean": 0.167875,
+        "e": 4.3411,
+        "r": 1.0
+      },
+      "svm": {
+        "f1": 0.5959,
+        "threshold": 0.629932,
+        "threshold_clean": 0.629932,
+        "e": 2.6,
+        "r": 1.0
+      },
+      "mlp": {
+        "f1": 0.552,
+        "threshold": 0.170889,
+        "threshold_clean": 0.170889,
+        "e": 5.0575,
+        "r": 1.0
+      },
+      "nn": {
+        "f1": 0.5806,
+        "threshold": 0.814015,
+        "threshold_clean": 0.814015,
+        "e": 5.1024,
+        "r": 1.0
+      }
+    },
+    "missing:low": {
+      "rf": {
+        "f1": 0.6142,
+        "threshold": 0.160226,
+        "threshold_clean": 0.167875,
+        "e": 4.3411,
+        "r": 0.9953
+      },
+      "svm": {
+        "f1": 0.6059,
+        "threshold": 0.621069,
+        "threshold_clean": 0.629932,
+        "e": 2.6,
+        "r": 1.0168
+      },
+      "mlp": {
+        "f1": 0.5483,
+        "threshold": 0.193289,
+        "threshold_clean": 0.170889,
+        "e": 5.0575,
+        "r": 0.9933
+      },
+      "nn": {
+        "f1": 0.5788,
+        "threshold": 0.804924,
+        "threshold_clean": 0.814015,
+        "e": 5.1024,
+        "r": 0.9969
+      }
+    },
+    "missing:mid": {
+      "rf": {
+        "f1": 0.6115,
+        "threshold": 0.138673,
+        "threshold_clean": 0.167875,
+        "e": 4.3411,
+        "r": 0.9909
+      },
+      "svm": {
+        "f1": 0.5862,
+        "threshold": 0.614088,
+        "threshold_clean": 0.629932,
+        "e": 2.6,
+        "r": 0.9837
+      },
+      "mlp": {
+        "f1": 0.5518,
+        "threshold": 0.186264,
+        "threshold_clean": 0.170889,
+        "e": 5.0575,
+        "r": 0.9996
+      },
+      "nn": {
+        "f1": 0.5852,
+        "threshold": 0.813188,
+        "threshold_clean": 0.814015,
+        "e": 5.1024,
+        "r": 1.0079
+      }
+    },
+    "missing:high": {
+      "rf": {
+        "f1": 0.6265,
+        "threshold": 0.131217,
+        "threshold_clean": 0.167875,
+        "e": 4.3411,
+        "r": 1.0152
+      },
+      "svm": {
+        "f1": 0.6064,
+        "threshold": 0.603142,
+        "threshold_clean": 0.629932,
+        "e": 2.6,
+        "r": 1.0176
+      },
+      "mlp": {
+        "f1": 0.5371,
+        "threshold": 0.164099,
+        "threshold_clean": 0.170889,
+        "e": 5.0575,
+        "r": 0.973
+      },
+      "nn": {
+        "f1": 0.5753,
+        "threshold": 0.814683,
+        "threshold_clean": 0.814015,
+        "e": 5.1024,
+        "r": 0.9909
+      }
+    },
+    "noise:low": {
+      "rf": {
+        "f1": 0.6234,
+        "threshold": 0.081483,
+        "threshold_clean": 0.167875,
+        "e": 4.3411,
+        "r": 1.0102
+      },
+      "svm": {
+        "f1": 0.5705,
+        "threshold": 0.329736,
+        "threshold_clean": 0.629932,
+        "e": 2.6,
+        "r": 0.9574
+      },
+      "mlp": {
+        "f1": 0.5427,
+        "threshold": 0.324912,
+        "threshold_clean": 0.170889,
+        "e": 5.0575,
+        "r": 0.9832
+      },
+      "nn": {
+        "f1": 0.5695,
+        "threshold": 0.866323,
+        "threshold_clean": 0.814015,
+        "e": 5.1024,
+        "r": 0.9809
+      }
+    },
+    "noise:mid": {
+      "rf": {
+        "f1": 0.5923,
+        "threshold": 0.074699,
+        "threshold_clean": 0.167875,
+        "e": 4.3411,
+        "r": 0.9598
+      },
+      "svm": {
+        "f1": 0.5427,
+        "threshold": 0.248279,
+        "threshold_clean": 0.629932,
+        "e": 2.6,
+        "r": 0.9107
+      },
+      "mlp": {
+        "f1": 0.5202,
+        "threshold": 0.431222,
+        "threshold_clean": 0.170889,
+        "e": 5.0575,
+        "r": 0.9424
+      },
+      "nn": {
+        "f1": 0.5783,
+        "threshold": 0.845195,
+        "threshold_clean": 0.814015,
+        "e": 5.1024,
+        "r": 0.996
+      }
+    },
+    "noise:high": {
+      "rf": {
+        "f1": 0.514,
+        "threshold": 0.077989,
+        "threshold_clean": 0.167875,
+        "e": 4.3411,
+        "r": 0.8329
+      },
+      "svm": {
+        "f1": 0.5553,
+        "threshold": 0.164465,
+        "threshold_clean": 0.629932,
+        "e": 2.6,
+        "r": 0.9319
+      },
+      "mlp": {
+        "f1": 0.5414,
+        "threshold": 0.545613,
+        "threshold_clean": 0.170889,
+        "e": 5.0575,
+        "r": 0.9808
+      },
+      "nn": {
+        "f1": 0.5531,
+        "threshold": 0.882396,
+        "threshold_clean": 0.814015,
+        "e": 5.1024,
+        "r": 0.9526
+      }
+    }
+  },
+  "events": [
+    {
+      "batch": 4,
+      "trigger": "band changed: clean -> missing:mid (missing_rate=0.09943, noise_signal=-0.04084)",
+      "previous_state": {
+        "band": "clean",
+        "model": "rf"
+      },
+      "action": "select argmax S(m) for band missing:mid: rf (threshold 0.1387)",
+      "new_state": {
+        "band": "missing:mid",
+        "model": "rf"
+      },
+      "S_scores": {
+        "rf": 0.7987,
+        "svm": 0.3457,
+        "mlp": 0.3278,
+        "nn": 0.7357
+      },
+      "outcome": {
+        "n_rows": 509,
+        "n_flagged": 28,
+        "inference_ms": 60.633
+      }
+    },
+    {
+      "batch": 7,
+      "trigger": "band changed: missing:mid -> clean (missing_rate=0.0, noise_signal=-0.09738)",
+      "previous_state": {
+        "band": "missing:mid",
+        "model": "rf"
+      },
+      "action": "select argmax S(m) for band clean: rf (threshold 0.1679)",
+      "new_state": {
+        "band": "clean",
+        "model": "rf"
+      },
+      "S_scores": {
+        "rf": 0.9392,
+        "svm": 0.6046,
+        "mlp": 0.3964,
+        "nn": 0.6636
+      },
+      "outcome": {
+        "n_rows": 508,
+        "n_flagged": 27,
+        "inference_ms": 50.099
+      }
+    }
+  ],
+  "data_version": {
+    "dataset": {
+      "name": "X1 with P3 (java_k_1_strict_2023_06_30)",
+      "url": "https://github.com/rmusab/vul-llm-finetune/tree/main/Datasets/with_p3",
+      "version": "commit 862ed17 (2025-04-02), archive dated 2023-06-30",
+      "licence": "No licence file in repository; academic use only",
+      "archive_sha256": "76e1bc8dd360d122b8939569bf57919df4f388d37d3f1762b0088732ba919e58"
+    },
+    "features": "frozen microsoft/codebert-base, mean of last hidden layer, max 512 tokens (midterm src/train_frozen_mlp.py)",
+    "feature_files_sha256": {
+      "train": "fba207d3810567e3f0e9bb0815d67aaf0caad8f84538afb089dccba45d513779",
+      "val": "9a76297192a5eff59ebd26cecd78889aa8755e8ab98576bc5f84c2003a02c5fd",
+      "test": "27a0236ce9ab26e803616ca1c5c4e53066244ed05ff467b54fab154924dc1e94"
+    },
+    "meta_sha256": "3fed2cbd0f7cdb5816315696b18b598b971253eda75003553ab9a47918de2d50"
+  },
+  "config": {
+    "seed": 42,
+    "noise_scale": 4.0,
+    "batch_size": 500,
+    "rates": [
+      0.0,
+      0.05,
+      0.1,
+      0.2
+    ],
+    "pool": [
+      "rf",
+      "svm",
+      "mlp",
+      "nn"
+    ],
+    "static_model": "rf"
+  }
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "check": "functional: models score NaN input",
+    "passed": true,
+    "detail": "4 models, 500 rows with 20% NaN -> finite scores in [0,1]"
+  },
+  {
+    "check": "functional: adaptation event logged",
+    "passed": true,
+    "detail": "val-A stream clean-10% missing-clean -> 2 events, all with ['action', 'new_state', 'outcome', 'previous_state', 'trigger'] (an event is logged on a band change; the model may stay the same)"
+  },
+  {
+    "check": "performance: controller overhead",
+    "passed": true,
+    "detail": "monitor+analyze+plan = 1.33 ms per 500-row batch (budget 50 ms; fastest model inference about 4.2 ms per 500 rows)"
+  },
+  {
+    "check": "data quality: no train leakage into val/test",
+    "passed": true,
+    "detail": "code-hash overlap between all partitions + identical feature rows train vs val/test = 0"
+  },
+  {
+    "check": "data quality: degradation rate and labels",
+    "passed": true,
+    "detail": "measured missing rates 0.0498, 0.1000, 0.2001; labels unchanged"
+  },
+  {
+    "check": "reproducibility: seeds and selection",
+    "passed": true,
+    "detail": "same mask for same seed: True; NN retrained with seed 42, max score difference 0.00e+00; selection map recomputed from the stored table = stored map"
+  },
+  {
+    "check": "test labels read once",
+    "passed": true,
+    "detail": "experiment read the test labels 1 time(s)"
+  }
+]
