@@ -17,6 +17,7 @@ DOCS = [ROOT / "report" / "Endterm_Report_Group1.docx",
         ROOT / "presentation" / "Endterm_Group1.pptx",
         ROOT / "presentation" / "Speech_EN.md",
         ROOT / "explanation_ru.md",
+        ROOT / "explanation_en.md",
         ROOT / "README.md"]
 
 # Constants of the method / assignment / references, not results
@@ -45,7 +46,7 @@ def allowed_numbers():
         elif isinstance(x, str):
             for t in re.findall(r"\d+(?:\.\d+)?", x):
                 values.add(float(t))
-    for f in ("metrics.json", "data_quality.json", "tests.json"):
+    for f in ("metrics.json", "data_quality.json", "tests.json", "derived.json"):
         walk(json.loads((RES / f).read_text()))
     walk(json.loads((ROOT / "data" / "data_version.json").read_text()) if (ROOT / "data" / "data_version.json").exists() else {})
     ok = set(CONSTANTS)
@@ -97,6 +98,7 @@ def main():
         text = re.sub(r"\d{4}-\d{2}-\d{2}|\w*\d{4}_\d{2}_\d{2}\w*", " ", text)   # dates, archive name
         text = re.sub(r"doi:\S+|ACCESS\.\S+|\d\.\d+e[+-]\d+|\[0,1\]", " ", text)   # DOI, 1e-5 style, ranges
         text = re.sub(r"\(\d+ words\)|target \d+ s|: \d+ s$", " ", text, flags=re.M)   # speech timing marks
+        text = re.sub(r"^#+ [^\n]*$|(Part|часть|Часть) \d+(\.\d+)?|§\d+", " ", text, flags=re.M)   # headings, section refs
         for tok in re.findall(r"[−+]?\d[\d,]*(?:\.\d+)?%?", text):
             t = tok.rstrip(",").rstrip(".")
             if t in ok or t.lstrip("+−") in ok or t.replace(",", "") in ok:

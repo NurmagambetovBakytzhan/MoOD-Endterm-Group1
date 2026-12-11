@@ -20,7 +20,7 @@ The weights are fixed on a separate validation stream (val-B). The test labels a
 | Short report (2–4 pages) | `report/Endterm_Report_Group1.pdf` (+ `.docx`) |
 | Slides (10-minute defense) | `presentation/Endterm_Group1.pdf` (+ `.pptx`) |
 | Speaker script (EN) | `presentation/Speech_EN.md` (+ `.docx`) |
-| Explanation for the defenders (RU) | `explanation_ru.md` |
+| **Start here:** the whole project explained simply (context, examples, glossary) | `explanation_en.md` (English), `explanation_ru.md` (Russian) |
 | Notebook with outputs | `notebooks/Endterm_Group1.ipynb` |
 | All numbers | `results/metrics.json`, `results/data_quality.json`, `results/tests.json` |
 | Adaptation events (MAPE-K log) | `results/adaptation_log.jsonl`, `results/knowledge_replay_*.json` |
@@ -89,7 +89,9 @@ python src/figures.py              # results/figures/*.png
 python src/tests.py                # 5 mandatory checks -> results/tests.json
 python demo.py                     # live replay clean -> 10% missing -> clean with adaptation events
 python scripts/make_notebook.py    # executes notebooks/Endterm_Group1.ipynb
+python src/derived.py               # derived numbers for the explanations
 python scripts/build_report.py && python scripts/build_slides.py && python scripts/build_docs.py
+python scripts/build_explanations.py   # explanation_en.md + explanation_ru.md
 python scripts/check_numbers.py    # every number in the documents must come from results/
 bash scripts/make_submission.sh    # submission/MoOD_Group1_Endterm.zip
 ```

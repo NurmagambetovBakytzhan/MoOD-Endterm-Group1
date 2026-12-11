@@ -1,4 +1,6 @@
-"""Build presentation/Speech_EN.md (+ .docx) and explanation_ru.md from results/.
+"""Build presentation/Speech_EN.md (+ .docx) from results/.
+(The beginner explanations explanation_en.md / explanation_ru.md come from build_explanations.py;
+the older defender notes function explanation_ru() below is kept for reference but no longer written.)
 
 Speech: 12 slides, 3 speakers, about 3:20 each (10 minutes in total).
 explanation_ru.md: a Russian explanation for the defenders with likely questions and answers.
@@ -267,8 +269,7 @@ def explanation_ru(F):
 def main():
     F = facts()
     per = speech(F)
-    (ROOT / "explanation_ru.md").write_text(explanation_ru(F))
-    print("speech timing:", per, "| wrote Speech_EN.md/.docx, explanation_ru.md")
+    print("speech timing:", per, "| wrote Speech_EN.md/.docx (explanations: build_explanations.py)")
 
 
 if __name__ == "__main__":
