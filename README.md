@@ -1,7 +1,7 @@
 # MoOD Endterm II — Group 1: Multi-criteria adaptive model selection
 
 **Management of Organizational Data, Master's programme, 2026.** Group 1: Akhmetov · Nurbulatuly Tamirlan · Nurmagambetov.
-Repository: <REPO_URL>
+Repository: https://github.com/NurmagambetovBakytzhan/MoOD-Endterm-Group1
 
 This project extends our Midterm I work (vulnerability detection for Java functions with CodeBERT). We added an
 **AdaptiveController** that chooses, batch by batch, which model to use when the input feature values are
